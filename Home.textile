@@ -1,0 +1,16 @@
+"Seminarpläne und Material":http://www.spinfo.phil-fak.uni-koeln.de/spinfo-java-seminar.html (auf der Spinfo-Homepage)
+
+h3. Softwaretechnologie II: Sommersemester
+
+table(#tableborders){ border: 2px solid #ccc; border-collapse: collapse; border-spacing: 0; width:100%;}.
+| *Sitzung* | *Fachlich* | *Technisch* | *Material* |
+| 1 | Formalia, Rückblick, Besprechung der Hausarbeit, Ausblick | Zusammenfassung: Grundlagen des Programmierens, Grundlagen der OOP | [[Notizen zu Sitzung 1]] |
+
+h3. Literatur
+
+* Bloch, J. (2008), _Effective Java, Second Edition_, Addison-Wesley.
+* Clark, M. (2006), _Projekt-Automatisierung_, Hanser.
+* Friedl, J. (2006), _Mastering Regular Expressions, Third Edition_, O'Reilly.
+* Gamma, E., Helm, R., Johnson, R. and J. Vlissides (1995), _Design Patterns_, Addison-Wesley.
+* Manning, C. D., Raghavan, P. and H. Schütze (2008), "_Introduction to Information Retrieval_":http://www-csli.stanford.edu/~hinrich/information-retrieval-book.html, Cambridge University Press.
+* Naftalin, M. and P. Wadler (2006), _Java Generics and Collections_, O'Reilly.
