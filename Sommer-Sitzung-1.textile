@@ -1,4 +1,4 @@
-h3. Softwaretechnologie: Java II, Sommersemester - Sitzung 1
+h2. Softwaretechnologie: Java (Teil II, Sommersemester), Notizen zu Sitzung 1
 
 table(#tableborders){ border: 2px solid #ccc; border-collapse: collapse; border-spacing: 0; width:100%;}.
 | *Thema* | *Stichworte* | *Material* |

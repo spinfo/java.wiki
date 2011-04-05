@@ -1,10 +1,12 @@
+h2. Softwaretechnologie: Java
+
 "Seminarpläne und Material":http://www.spinfo.phil-fak.uni-koeln.de/spinfo-java-seminar.html (auf der Spinfo-Homepage)
 
 h3. Softwaretechnologie II: Sommersemester
 
 table(#tableborders){ border: 2px solid #ccc; border-collapse: collapse; border-spacing: 0; width:100%;}.
 | *Sitzung* | *Fachlich* | *Technisch* | *Material* |
-| 1 | Formalia, Rückblick, Besprechung der Hausarbeit, Ausblick | Zusammenfassung: Grundlagen des Programmierens, Grundlagen der OOP | [[Sommer-Sitzung-1-Notizen]] |
+| 1 | Formalia, Rückblick, Besprechung der Hausarbeit, Ausblick | Zusammenfassung: Grundlagen des Programmierens, Grundlagen der OOP | [[Sommer-Sitzung-1]] |
 
 h3. Literatur
 
