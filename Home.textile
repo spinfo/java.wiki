@@ -4,7 +4,7 @@ h3. Softwaretechnologie II: Sommersemester
 
 table(#tableborders){ border: 2px solid #ccc; border-collapse: collapse; border-spacing: 0; width:100%;}.
 | *Sitzung* | *Fachlich* | *Technisch* | *Material* |
-| 1 | Formalia, Rückblick, Besprechung der Hausarbeit, Ausblick | Zusammenfassung: Grundlagen des Programmierens, Grundlagen der OOP | [[Notizen zu Sitzung 1]] |
+| 1 | Formalia, Rückblick, Besprechung der Hausarbeit, Ausblick | Zusammenfassung: Grundlagen des Programmierens, Grundlagen der OOP | [[Sommer-Sitzung-1-Notizen]] |
 
 h3. Literatur
 
