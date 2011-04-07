@@ -1,0 +1,4 @@
+digraph { 
+	rankdir=LR; Programmieren -> "Algorithmen (Rezept, Idee)"; 
+	Programmieren -> "Datenstrukturen (Material, Zutaten)" 
+}

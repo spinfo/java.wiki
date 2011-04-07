@@ -1,16 +1,18 @@
 h2. Softwaretechnologie: Java
 
-"Seminarpläne und Material":http://www.spinfo.phil-fak.uni-koeln.de/spinfo-java-seminar.html (auf der Spinfo-Homepage)
+"Seminarpläne auf der Spinfo-Homepage":http://www.spinfo.phil-fak.uni-koeln.de/spinfo-java-seminar.html | "Twitter-Account zum Seminar":http://www.twitter.com/spinfojava
 
 h3. Softwaretechnologie II: Sommersemester
 
 table(#tableborders){ border: 2px solid #ccc; border-collapse: collapse; border-spacing: 0; width:100%;}.
-| *Sitzung* | *Fachlich* | *Technisch* | *Material* |
-| 1 | Formalia, Rückblick, Besprechung der Hausarbeit, Ausblick | Zusammenfassung: Grundlagen des Programmierens, Grundlagen der OOP | [[Sommer-Sitzung-1]] |
+| *Sitzung* | *Fachlich* | *Technisch* | *Material* | *Beispiele* | *Aufgaben* | *Literatur* |
+| 1 | Formalia, Rückblick, Besprechung der Hausarbeit, Ausblick | Zusammenfassung: Grundlagen des Programmierens, Grundlagen der OOP | [[Sommer-Sitzung-1]] | -- | -- | -- |
+| 2 | Listen und Komplexität | Tupel, Queue, Stack, Iterator, O-Notation | [[Sommer-Sitzung-2]] | "Lists":https://github.com/spinfo/java/blob/master/src/Lists.java | [[Sommer-Aufgabe-1]] | "Wikipedia":http://en.wikipedia.org/wiki/Linked_list (linked list); Cormen et al. (2001), III/10.1-10.3 (Elementary Data Structures); Gamma et al. (1995), S. 257-271 (Iterator) |
 
 h3. Literatur
 
 * Bloch, J. (2008), _Effective Java, Second Edition_, Addison-Wesley.
+* Cormen, T., Leiserson, C., Rivest, R. and C. Stein (2001) _Introduction to Algorithms, Second Edition_, MIT Press 
 * Clark, M. (2006), _Projekt-Automatisierung_, Hanser.
 * Friedl, J. (2006), _Mastering Regular Expressions, Third Edition_, O'Reilly.
 * Gamma, E., Helm, R., Johnson, R. and J. Vlissides (1995), _Design Patterns_, Addison-Wesley.

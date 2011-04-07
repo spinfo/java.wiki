@@ -1,0 +1,5 @@
+digraph { 
+	rankdir=LR; 
+	Methoden -> "Prozeduren: mach was"; 
+	Methoden -> "Funktionen: ergibt was" 
+}
