@@ -1,6 +1,6 @@
 h2. Softwaretechnologie: Java
 
-"Seminarpläne auf der Spinfo-Homepage":http://www.spinfo.phil-fak.uni-koeln.de/spinfo-java-seminar.html | "Twitter-Account zum Seminar":http://www.twitter.com/spinfojava
+"Seminarseite auf der Spinfo-Homepage":http://www.spinfo.phil-fak.uni-koeln.de/spinfo-java-seminar.html | "Twitter-Account zum Seminar":http://www.twitter.com/spinfojava
 
 h3. Softwaretechnologie II: Sommersemester
 
