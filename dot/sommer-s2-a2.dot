@@ -1,0 +1,14 @@
+digraph{
+	rankdir=LR
+	node[shape=record]
+	n1[label="{{value|next}}"]
+	n2[label="{{value|next}}"]
+	n3[label="{{value|next}}"]
+	v1[shape=none label="\"first\""]
+	v2[shape=none label="\"second\""]
+	v3[shape=none label="\"third\""]
+	n1->n2->n3[tailport=se headport=w]
+	n1->v1[tailport=ne]
+	n2->v2[tailport=ne]
+	n3->v3[tailport=ne]
+}

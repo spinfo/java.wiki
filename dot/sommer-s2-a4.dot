@@ -1,0 +1,15 @@
+digraph{
+	rankdir=LR
+	node[shape=box]
+	list[label="List"]
+	iter[label="Iterator"]
+	stack[label="Stack"]
+	queue[label="Queue"]
+	n[label="Node"]
+	n->stack[arrowhead=odiamond]
+	n->queue[arrowhead=odiamond]
+	n->n[arrowhead=odiamond]
+	stack->list[arrowhead=open]
+	queue->list[arrowhead=open]
+	list->iter[arrowhead=none arrowtail=odiamond dir=back]
+}

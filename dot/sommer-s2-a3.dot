@@ -1,0 +1,8 @@
+digraph{
+	rankdir=LR
+	node[shape=box]
+	list[label="List"]
+	n[label="Node"]
+	n->list[arrowhead=odiamond]
+	n->n[arrowhead=odiamond]
+}
