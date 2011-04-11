@@ -1,4 +1,5 @@
-digraph { 
+digraph {
+  node[shape=box]
 	rankdir=LR; Programmieren -> "Algorithmen (Rezept, Idee)"; 
-	Programmieren -> "Datenstrukturen (Material, Zutaten)" 
+	Programmieren -> "Datenstrukturen (Material, Zutaten)"
 }

@@ -1,4 +1,5 @@
-digraph { 
+digraph {
+  node[shape=box]
 	rankdir=LR; 
 	Vererbung -> "Implementationsvererbung (Java: extends)"; 
 	Vererbung -> "Interface-Vererbung (Java: implements)" 
