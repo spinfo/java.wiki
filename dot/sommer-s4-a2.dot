@@ -1,0 +1,16 @@
+digraph{
+	node[shape=box]
+	Ich
+	Schwester
+	Vater
+	Tante
+	Cousin
+	Cousine
+	Opa
+	
+	subgraph cluster_0 {
+	label="Stammbaum, umgedreht (Wurzel oben, Blätter unten)"
+	Opa->Vater; Opa->Tante
+	Vater->Ich;	Vater->Schwester; Tante->Cousin; Tante->Cousine
+	}
+}

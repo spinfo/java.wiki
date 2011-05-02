@@ -1,0 +1,18 @@
+digraph{
+	node[shape=box];
+	pr1[label=1];pr2[label=2];pr3[label=3]
+	in1[label=1];in2[label=2];in3[label=3]
+	po1[label=1];po2[label=2];po3[label=3]
+	subgraph cluster_1{
+	label="Pre-order\n(root first)"
+	pr1->pr2;pr1->pr3
+	}
+	subgraph cluster_2{
+	label="In-order\n(root middle)"
+	in2->in1;in2->in3
+	}
+	subgraph cluster_3{
+	label="Post-order\n(root last)"
+	po3->po1;po3->po2
+	}
+}

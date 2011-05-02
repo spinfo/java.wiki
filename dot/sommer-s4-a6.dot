@@ -1,0 +1,24 @@
+digraph{
+	
+	node[shape=record];
+	n1[label="{Node|left:Node\nright:Node|...}"];t1[label="{Tree|root:Node|...}"]
+	n2[label="{Node|children:\nList\<Node\>|...}"];t2[label="{Tree|root:Node|...}"]
+	n3[label="{Node|head:Node\ntail:Node|...}"];t3[label="{Tree|root:Node|...}"]
+	
+	n1->n1[arrowhead=odiamond label=2 headport=n]
+	n2->n2[arrowhead=odiamond label=n headport=n]
+	n3->n3[arrowhead=odiamond label=2 headport=n]
+	
+	subgraph cluster_1{
+	label="Binärbaum,\n2 Referenzen"
+	n1->t1[arrowhead=odiamond]
+	}
+	subgraph cluster_2{
+	label="Allg. Baum,\nn Referenzen"
+	n2->t2[arrowhead=odiamond]
+	}
+	subgraph cluster_3{
+	label="Allg. Baum,\n2 Referenzen"
+	n3->t3[arrowhead=odiamond]
+	}
+}
