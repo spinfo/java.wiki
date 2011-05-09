@@ -1,0 +1,29 @@
+digraph{
+	node[shape=box]
+	subgraph cluster1{
+		label="Worst+Best"
+		n1[label="n"]
+		n1->0
+		subgraph cluster11{
+			label="O(n)"
+			n1->b1
+		}
+		b1[label="n-1"]
+		h11[label="(n-1)/2-1"]
+		h12[label="(n-1)/2"]
+		b1->h11
+		b1->h12
+	}
+	
+	subgraph cluster2{
+		label="Best"
+		subgraph cluster_22{
+			label="O(n)"
+			n2[label="n"]
+		}
+		h21[label="(n-1)/2"]
+		h22[label="(n-1)/2"]
+		n2->h21
+		n2->h22
+	}
+}

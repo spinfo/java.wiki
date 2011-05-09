@@ -1,0 +1,9 @@
+graph{
+	node[shape=record width=5]
+	edge[style=invis]
+	rankdir=LR
+	
+	a[label="{left||||i||||j||||right}"]
+	a--"left bis i ist <=x; i+1 bis j-1 ist > x; j bis right-1 ist undef"[constraint=false]
+	
+}
