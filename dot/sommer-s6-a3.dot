@@ -1,0 +1,35 @@
+digraph{
+	node[shape=record]
+	rankdir=LR
+	subgraph cluster_0 {
+		label="U"
+		"..."//1;9;4;0;7;6
+		
+		subgraph cluster_1 {
+			label="K"
+			k1;k2;k3;k4
+		}
+	}
+	
+	k1->b2
+	k2->b3
+	k3->b5
+	k4->b3
+	
+	b2[label="h(k1)"]
+	b3[label="h(k2)\nh(k4)"]
+	b5[label="h(k3)"]
+	
+	b2->l2
+	b3->l3
+	b5->l5
+	
+	l2[label="{k1|next}"]
+	l3[label="{k2|next}"]
+	l5[label="{k3|next}"]
+	
+	l3->l33
+	
+	l33[label="{k4|next}"]
+	
+}
