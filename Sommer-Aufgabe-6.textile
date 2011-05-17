@@ -1,0 +1,4 @@
+h1. Softwaretechnologie: Java (Teil II, Sommersemester), Aufgabe 6
+
+# Stellen Sie Ihre Umsetzung eines Wörterbuchs aus der vorigen Aufgabe ([[Sommer-Aufgabe-5]]) auf die Verwendung einer @Map@ aus dem Java Collection Framework um. Notieren Sie Vor- oder Nachteile der verwendeten Map-Implementierung in einem Kommentar.
+# Implementieren Sie eine beliebige Klasse mit mindestens drei Attributen mit voller Unterstützung für die Verwendung in Java-Collections, d.h. implementieren sie korrekte @equals@, @compareTo@, @hashCode@ und @toString@ Methoden. Stellen Sie mit Unit-Tests sicher, dass Ihre Objekte mit den verschiedenen im Seminar besprochenen Set- und Map-Implementierungen funktionieren.
