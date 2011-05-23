@@ -1,0 +1,17 @@
+digraph {
+	edge[dir=back]
+	node[shape=box width=1.15]
+	Iterable -> Collection
+	Collection -> List
+	
+	ArrayList[style=filled fillcolor=gray95]
+	LinkedList[style=filled fillcolor=gray95]
+	List -> ArrayList
+	List -> LinkedList
+	
+	AO[shape=none label="get at index: O(1)\nadd at end: O(1)\nadd at beg.: O(n)"]
+	ArrayList->AO [style=invis]
+	
+	LO[shape=none label="get at index: O(n)\nadd at end: O(1)\nadd at beg.: O(1)"]
+	LinkedList->LO [style=invis]
+}

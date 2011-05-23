@@ -1,0 +1,15 @@
+digraph {
+	edge[dir=back]
+	node[shape=box width=1.15]
+	
+	HashMap[style=filled fillcolor=gray95]
+	TreeMap[style=filled fillcolor=gray95]
+	Map -> HashMap
+	Map -> TreeMap
+	
+	HO[shape=none label="get: O(1)\nput: O(1)"]
+	HashMap->HO [style=invis]
+	
+	TO[shape=none label="get: O(log n)\nput: O(log n)"]
+	TreeMap->TO [style=invis]
+}

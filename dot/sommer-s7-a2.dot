@@ -1,0 +1,17 @@
+digraph {
+	edge[dir=back]
+	node[shape=box width=1.15]
+	Iterable -> Collection
+	Collection -> Set
+	
+	TreeSet[style=filled fillcolor=gray95]
+	HashSet[style=filled fillcolor=gray95]
+	Set -> HashSet
+	Set -> TreeSet
+	
+	HSO[shape=none label="add: O(1)\ncon: O(1)"]
+	HashSet->HSO [style=invis]
+	
+	TSO[shape=none label="add: O(log n)\ncon: O(log n)"]
+	TreeSet->TSO [style=invis]
+}

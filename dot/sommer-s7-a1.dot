@@ -1,0 +1,8 @@
+digraph {
+	edge[dir=back]
+	node[shape=box width=1]
+	Iterable -> Collection
+	Collection -> Set
+	Collection -> List
+	Collection -> Queue
+}
