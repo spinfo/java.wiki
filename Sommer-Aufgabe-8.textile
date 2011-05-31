@@ -1,0 +1,5 @@
+h1. Softwaretechnologie: Java (Teil II, Sommersemester), Aufgabe 8
+
+# Erweitern Sie den besprochenen Präprozessor um die Behandlung zusammengesetzter Ausdrücke wie @Daimler-Benz@ oder @H&M@. Testen Sie Ihre Erweiterung mit Unit-Tests.
+# Verändern Sie die Behandlung mehrerer Suchwörter bei der Suche im Index: statt wie besprochen per AND-Verknüpfung (@"brutus caesar"@ -> @"brutus AND caesar"@), behandeln Sie die Suchwörter als OR-Verknüpfung (@"brutus caesar"@ -> @"brutus OR caesar"@).
+# Überlegen Sie, wie Sie AND- und OR-Abfragen direkt in der Suchsyntax unterstützen können (d.h. Suchstring @"brutus AND caesar"@ bzw. @"brutus OR caesar"@). Notieren Sie Ihre Überlegungen als Kommentare an passender Stelle im Code.
