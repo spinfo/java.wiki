@@ -1,0 +1,21 @@
+digraph {
+	node[shape=record]
+	rankdir=LR
+	
+	subgraph cluster_0 {
+		label="dictionary"
+		Brutus
+		Caesar
+		Calpurnia
+	}
+	
+	subgraph cluster_1 {
+		label="postings"
+		P1[label="{1|2|4|11|31|45|173|174}"]
+		P2[label="{1|2|4|5|6|16|57|132}"]
+		P3[label="{2|31|54|101}"]
+		Brutus -> P1
+		Caesar -> P2
+		Calpurnia -> P3
+	}
+}

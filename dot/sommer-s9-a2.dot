@@ -1,0 +1,14 @@
+digraph {
+	node[shape=record]
+	rankdir=LR
+	Brutus
+	Calpurnia
+	Intersection[shape=none]
+	P1[label="{1|2|4|11|31|45|173|174}"]
+	P3[label="{2|31|54|101}"]
+	I[label="{2|31}"]
+	Brutus -> P1
+	Calpurnia -> P3
+	Intersection -> I[style=dashed]
+	
+}
