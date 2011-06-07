@@ -15,13 +15,15 @@ table(#tableborders){ border: 2px solid #ccc; border-collapse: collapse; border-
 | 7 | Generische Datenstrukturen und Algorithmen in Java | Java Generics und Collections; Interfaces und Implementierungen: Collection, List, Set, Map | [[Sommer-Sitzung-7]]; Beispiele: "CollectionsGenerics":https://github.com/spinfo/java/blob/master/src/CollectionsGenerics.java | [[Sommer-Aufgabe-6]] | Naftalin & Wadler (2006), Kap. 1 (Generics), 10-12, z.T. 13-17 (Collections); Bloch (2008), Item 52 (Refer to objects by their interfaces); "The Java Tutorials":http://download.oracle.com/javase/tutorial/collections/index.html (Collections) |
 | 8 | Lexikographischer Zeichenkettenvergleich | Sortierregeln; Strategy-Pattern; Comparator & Comparable; RuleBasedCollator & Locale | [[Sommer-Sitzung-8]]; Beispiele: "Collation":https://github.com/spinfo/java/blob/master/src/Collation.java | [[Sommer-Aufgabe-7]] | "Wikipedia":http://en.wikipedia.org/wiki/Collation (Collation); Naftalin & Wadler (2006), Kap. 3 (Comparison and Bounds); Gamma et al. (1995), S. 315-323 (Strategy); "The Java Tutorials":http://download.oracle.com/javase/tutorial/i18n/text/collationintro.html (Comparing Strings) |
 | 9 | Volltextsuche: Index und Vorverarbeitung | Index-Erstellung und -Abfrage; Reguläre Ausdrücke und Tokenisierung; Enum Types | [[Sommer-Sitzung-9]]; Beispiele: "Index":https://github.com/spinfo/java/blob/master/src/Index.java | [[Sommer-Aufgabe-8]] | Manning et al. (2008), Kap. 1 (Boolean retrieval) und 2 (term vocabulary & postings lists); Friedl (2006), Kap. 1 (Introduction to Regular Expressions) und 8 (Java); The Java Tutorials: "Regular Expressions":http://download.oracle.com/javase/tutorial/essential/regex/ und "Enum Types":http://download.oracle.com/javase/tutorial/java/javaOO/enum.html |
+| 10 | Editierdistanz für unscharfe Suche | Rekursion, Memoisierung, Dynamic Programming | Beispiele: "EditDistance":https://github.com/spinfo/java/blob/master/src/EditDistance.java | [[Sommer-Aufgabe-9]] | Manning et al. (2008), Kap. 3 (Dictionaries and Tolerant Retrieval); Gusfield (1997), Kap. 11 (Core String Edits, Alignments, and Dynamic Programming) |
 
 h3. Literatur
 
 * Bloch, J. (2008), _Effective Java, Second Edition_, Addison-Wesley.
-* Cormen, T., Leiserson, C., Rivest, R. and C. Stein (2001) _Introduction to Algorithms, Second Edition_, MIT Press 
+* Cormen, T., Leiserson, C., Rivest, R. and C. Stein (2001), _Introduction to Algorithms, Second Edition_, MIT Press 
 * Clark, M. (2006), _Projekt-Automatisierung_, Hanser.
 * Friedl, J. (2006), _Mastering Regular Expressions, Third Edition_, O'Reilly.
 * Gamma, E., Helm, R., Johnson, R. and J. Vlissides (1995), _Design Patterns_, Addison-Wesley.
+* Gusfield, D. (1997), _Algorithms on Strings, Trees and Sequences: Computer Science and Computational Biology_, Cambridge University Press.
 * Manning, C. D., Raghavan, P. and H. Schütze (2008), "Introduction to Information Retrieval":http://www-csli.stanford.edu/~hinrich/information-retrieval-book.html, Cambridge University Press.
 * Naftalin, M. and P. Wadler (2006), _Java Generics and Collections_, O'Reilly.
