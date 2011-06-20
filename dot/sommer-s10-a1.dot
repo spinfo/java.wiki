@@ -1,0 +1,29 @@
+digraph recursion {
+	rankdir=LR
+	
+	1[label=""]
+	
+	11[label="I"]
+	12[label="R"]
+	13[label="D"]
+	
+	21[label="I"]
+	22[label="R"]
+	23[label="D"]
+	
+	31[label="I"]
+	32[label="R"]
+	33[label="D"]
+	
+	1->11
+	1->12[style=dashed]
+	1->13[style=dashed]
+	
+	11->21
+	11->22[style=dashed]
+	11->23[style=dashed]
+	
+	21->31
+	21->32[style=dashed]
+	21->33[style=dashed]
+}
