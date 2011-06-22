@@ -16,6 +16,7 @@ table(#tableborders){ border: 2px solid #ccc; border-collapse: collapse; border-
 | 8 | Lexikographischer Zeichenkettenvergleich | Sortierregeln; Strategy-Pattern; Comparator & Comparable; RuleBasedCollator & Locale | [[Sommer-Sitzung-08]] | "Collation":https://github.com/spinfo/java/blob/master/src/Collation.java | [[Sommer-Aufgabe-07]] | "Wikipedia":http://en.wikipedia.org/wiki/Collation (Collation); Naftalin & Wadler (2006), Kap. 3 (Comparison and Bounds); Gamma et al. (1995), S. 315-323 (Strategy); "The Java Tutorials":http://download.oracle.com/javase/tutorial/i18n/text/collationintro.html (Comparing Strings) |
 | 9 | Volltextsuche: Index und Vorverarbeitung | Index-Erstellung und -Abfrage; Reguläre Ausdrücke und Tokenisierung; Enum Types | [[Sommer-Sitzung-09]] | "Index":https://github.com/spinfo/java/blob/master/src/Index.java | [[Sommer-Aufgabe-08]] | Manning et al. (2008), Kap. 1 (Boolean retrieval) und 2 (term vocabulary & postings lists); Friedl (2006), Kap. 1 (Introduction to Regular Expressions) und 8 (Java); The Java Tutorials: "Regular Expressions":http://download.oracle.com/javase/tutorial/essential/regex/ und "Enum Types":http://download.oracle.com/javase/tutorial/java/javaOO/enum.html |
 | 10 | Editierdistanz für unscharfe Suche | Rekursion, Memoisierung, Dynamic Programming | [[Sommer-Sitzung-10]] | "EditDistance":https://github.com/spinfo/java/blob/master/src/EditDistance.java | [[Sommer-Aufgabe-09]] | Manning et al. (2008), Kap. 3 (Dictionaries and Tolerant Retrieval); Gusfield (1997), Kap. 11 (Core String Edits, Alignments, and Dynamic Programming) |
+| 11 | Web-Crawling zur Korpuserstellung | Grundlagen von HTML-Verarbeitung und Concurrency; externe Bibliotheken | -- | "Crawling":https://github.com/spinfo/java/blob/master/src/Crawling.java | [[Sommer-Aufgabe-10]] | Manning et al. (2008), Kap. 20 (Web crawling and indexes); Bloch (2008), Kap. 10 (Concurrency); Goetz (2006); "The Java Tutorials":http://download.oracle.com/javase/tutorial/essential/concurrency/ (Concurrency)
 
 h3. Literatur
 
@@ -24,6 +25,7 @@ h3. Literatur
 * Clark, M. (2006), _Projekt-Automatisierung_, Hanser.
 * Friedl, J. (2006), _Mastering Regular Expressions, Third Edition_, O'Reilly.
 * Gamma, E., Helm, R., Johnson, R. and J. Vlissides (1995), _Design Patterns_, Addison-Wesley.
-* Gusfield, D. (1997), _Algorithms on Strings, Trees and Sequences: Computer Science and Computational Biology_, Cambridge University Press.
+* Goetz, B. (2006), _Java Concurrency in Practice_, Addison-Wesley.
+* Gusfield, D. (1997), _Algorithms on Strings, Trees and Sequences_, Cambridge University Press.
 * Manning, C. D., Raghavan, P. and H. Schütze (2008), "Introduction to Information Retrieval":http://www-csli.stanford.edu/~hinrich/information-retrieval-book.html, Cambridge University Press.
 * Naftalin, M. and P. Wadler (2006), _Java Generics and Collections_, O'Reilly.
