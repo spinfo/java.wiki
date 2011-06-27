@@ -1,0 +1,14 @@
+digraph arch {
+	rankdir=LR
+	node[shape=none]
+	Web
+	Crawler
+	Index
+	Search
+	User
+	
+	Web->Crawler[dir=both]
+	Crawler->Index
+	Index->Search[dir=both]
+	Search->User[dir=back]
+}

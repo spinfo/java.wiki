@@ -1,0 +1,26 @@
+digraph html {
+	p1[label="p"]
+	p2[label="p"]
+	
+	a11[label="a"]
+	a12[label="a"]
+	a21[label="a"]
+	a22[label="a"]
+	
+	div1[label="div"]
+	div2[label="div"]
+	
+	html->head
+	html->body
+	
+	body->div1
+	
+	div1->div2
+	div1->p1
+	div2->p2
+
+	p1->a11
+	p1->a12
+	p2->a21
+	p2->a22
+}
