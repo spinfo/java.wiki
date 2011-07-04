@@ -1,0 +1,16 @@
+digraph crawl {
+	
+	edge[style=dashed]
+	all->jar 
+	all->doc
+	all->report
+	
+	jar->compile
+	
+	doc->compile
+	test->compile
+	
+	report->test
+	
+	compile->prepare[label=" depends on"]
+}
