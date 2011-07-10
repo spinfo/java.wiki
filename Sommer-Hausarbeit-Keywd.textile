@@ -41,7 +41,7 @@ Die Vorlage enthält eine Stoppwortliste mit solchen Wörtern in @res/stopwords.
 
 h5. TF-IDF
 
-Selbst mit Stoppwortliste hat die Verwendung der einfachen Termfrequenz ein Problem: Wörter, die insgesamt im Korpus häufig vorkommen, sind keine guten Diskriminatoren für einzelne Dokumente. In einem Korpus über Autos etwa ist zu erwarten, dass in allen Artikeln der Begriff Auto häufig vorkommt, und damit kein gutes Keyword für einzelne Artikel darstellt.
+Selbst mit Stoppwortliste hat die Verwendung der einfachen Termfrequenz ein Problem: Wörter, die insgesamt im Korpus häufig vorkommen, sind keine guten Diskriminatoren für einzelne Dokumente. In einem Korpus über Autos etwa ist zu erwarten, dass in allen Artikeln der Begriff _Auto_ häufig vorkommt, und damit kein gutes Keyword für einzelne Artikel darstellt.
 
 Eine Grundidee ist hier, nur Wörter hoch zu bewerten, die in einem Dokument häufig vorkommen, aber im gesamten Korpus selten vorkommen. Dazu wird zunächst die Dokumentenfrequenz @df(t,c)@ für einen Term ermittelt, d.h. die Anzahl von Dokumenten im Korpus @c@, in denen der Term @t@ vorkommt. 
 
@@ -69,15 +69,15 @@ Die Vorlage enthält folgende Verzeichnisse:
 Sowie die Dateien:
 
 * @build.xml@ definiert den Build-Prozess für Ant (s. Details unten)
-* @keywd.jar@ enthält eine ausführbare Referenzimplementierung der Zielfunktionalität (ausführbar auf der Kommandozeile über @java -jar keywd.jar@)
+* @keywd.jar@ enthält eine ausführbare Referenzimplementierung der Zielfunktionalität (ausführbar auf der Kommandozeile über @java -jar keywd.jar@, optional kann der absolute Pfad zu einem serialisierten Korpus übergeben werden, s.u.)
 
-Damit Ihre Implementation im Hauptprogramm und in den JUnit-Tests genutzt wird, müssen Sie die Klassen @Keywd@ und @KeywdTests@ so anpassen, dass Instanzen Ihrer Klasse verwendet werden.
+Damit Ihre Implementation im Hauptprogramm und in den JUnit-Tests genutzt wird, müssen Sie die Klassen @Keywd@ und @KeywdTests@ so anpassen, dass Instanzen Ihrer Klassen verwendet werden.
 
 Es empfiehlt sich, eigene Tests zu schreiben, um die Funktionalität Ihres Programms besser überprüfen zu können und Fehlfunktionen, die sich evtl. eingeschlichen haben, schnell zu entdecken. Orientieren Sie sich dazu an den Tests im Beispielcode aus dem Semester.
 
 h3. Ant-Build
 
-Im Projektverzeichnis befindet sich eine Datei namens @build.xml@. Dies ist das Build-Skript für Ant, das u.A. Javadocs des Projekts automatisch erzeugt. Ziehen Sie die Datei auf den Ant view, klappen Sie @keywd@ auf, und Führen Sie einen Doppelklick auf das target @doc@ aus. In der Console von Eclipse sollte eine Ausgabe erscheinen, die mit _BUILD SUCCESSFUL_ endet. 
+Im Projektverzeichnis befindet sich eine Datei namens @build.xml@. Dies ist das Build-Skript für Ant, das u.A. Javadocs des Projekts automatisch erzeugt. Ziehen Sie die Datei in Eclipse auf den Ant-View, klappen Sie @keywd@ auf, und Führen Sie einen Doppelklick auf das target @doc@ aus (alternativ können Sie in der Kommandozeile @ant doc@ ausführen). In der Konsole von Eclipse sollte eine Ausgabe erscheinen, die mit _BUILD SUCCESSFUL_ endet. 
 
 Wenn Sie mit der Implementierung fertig sind, sollte auch das Ausführen des Default-Targets @all@ in einem erfolgreichen Build enden. Dieses Target kompiliert den Code, führt die Tests aus, generiert Javadoc, und führt schließlich die Klasse @Keywd@ aus. Ein erfolgreicher Build bei Ausführung des @all@ Targets ist eine notwendige Bedingung für die Annahme Ihres Projekts.
 
@@ -116,13 +116,11 @@ h3. Extraktion
 
 * Entsprechend der auszuprogrammierenden Teile, die durch die Interfaces @Corpus@, @Document@ und @Extractor@ sowie die Methodenrümpfe in @Keywd@ vorgegeben sind, muss eine Ermittlung von Text, Termen, Ort und Keywords der verarbeiteten Websites implementiert werden. Die @toString@ Repräsentation von Dokumenten muss den Titel des Dokuments enthalten (vgl. Referenzimplementierung).
 * Zur Kapselung des Extraktionsalgorithmus wird das Interface @Extractor@ bereitgestellt (eine Form des Strategy-Patterns, das Sie vom Comparator kennen). Sie müssen mindestens zwei Strategien zur Extraktion implementieren: eine Häufigkeitsanalyse inklusive Stoppwortfilter, und eine TF-IDF-Analyse.
-* Bei der Berechnung von Termfrequenz (TF) und Dokumentenfrequenz (DF) muss ihr Programm in konstanter Zeit ein Ergebnis für diese Teilschritte liefern, damit die Laufzeitkomplexität der Keyword-Extraktion auch für größere Texte praktikabel bleibt.
+* Bei der Berechnung von Termfrequenz (TF) und Dokumentenfrequenz (DF) muss ihr Programm in konstanter Zeit ein Ergebnis für diese Teilschritte liefern, damit die Laufzeitkomplexität der Keyword-Extraktion auch für größere Korpora praktikabel bleibt.
 
 h3. Visualisierung
 
-Wie über die Interfaces @Corpus@ und @Document@ definiert (Methode @toDot@), sollen Ihre Implementierungen eine Visualisierung über Graphviz DOT zurückgeben. Diese wird von dem vorhandenen Templating-System mittels der Google Charts API in eine Darstellung umgewandelt, die automatisch in den generierten Bericht eingefügt wird (vgl. Keywd-Klasse und Ergebnis der Referenzimplementierung).
-
-Die Referenzimplementierung etwa stellt für ein Korpus die verwendeten Seed-URLs, die Zahl der eingelesenen Dokumente und die Gesamtzahl der Terme im Korpus dar:
+Wie über die Interfaces @Corpus@ und @Document@ definiert (Methode @toDot@), sollen Ihre Implementierungen eine Visualisierung über Graphviz DOT zurückgeben. Diese wird von dem vorgegebenen Templating-System mittels der Google Charts API in eine Darstellung umgewandelt, die automatisch in den generierten Bericht eingefügt wird (vgl. Keywd-Klasse und Ergebnis der Referenzimplementierung). Die Referenzimplementierung etwa stellt für ein Korpus die verwendeten Seed-URLs, die Zahl der eingelesenen Dokumente und die Gesamtzahl der Terme im Korpus dar:
 
 <img width="500px" src="img/sommer-ha-keywd-a04.png"/>
 
@@ -130,22 +128,18 @@ Ein Dokument wird in der Referenzimplementierung als Übersicht der URL, der aus
 
 <img width="300px" src="img/sommer-ha-keywd-a05.png"/>
 
-Es steht ihnen frei, eine vergleichbare Visualisierung zu implementieren oder alternative Formen, z.B. für Dokumente die Seite, von der das Dokument verlinkt war, Details zu den weitergehenden Links oder extrahierten Keywords bzw. für das Korpus Details zu Crawl-Tiefe, Struktur des Korpus etc. In jedem Fall muss die Visualisierung eine dynamische Komponente enthalten, d.h. sie muss sich für unterschiedliche Dokumente und Korpora unterscheiden. Studieren Sie zur Erzeugung der DOT-Darstellung den Beispiel-Code aus dem Seminar sowie die "DOT-Einführung":http://www.graphviz.org/pdf/dotguide.pdf und die "Graphviz-Dokumentation":http://www.graphviz.org/Documentation.php
+Es steht ihnen frei, eine vergleichbare Visualisierung zu implementieren oder alternative Formen, z.B. für Dokumente die Seite, von der das Dokument verlinkt war, Details zu den weitergehenden Links oder extrahierten Keywords bzw. für das Korpus Details zu Crawl-Tiefe, Struktur des Korpus etc. In jedem Fall muss die Visualisierung eine dynamische Komponente enthalten, d.h. sie muss sich für unterschiedliche Dokumente und Korpora unterscheiden. Studieren Sie zur Erzeugung der DOT-Darstellung den Beispiel-Code aus dem Seminar sowie die "DOT-Einführung":http://www.graphviz.org/pdf/dotguide.pdf und die "Graphviz-Dokumentation":http://www.graphviz.org/Documentation.php.
 
 h3. Javadoc
 
-Die Klassen der Vorlage sind vollständig mit Javadoc kommentiert. Öffnen Sie die Datei @index.html@ (wählen Sie den Punkt _Open With -> System Editor_ im Kontextmenü) im Verzeichnis @build/doc@ nach Ausführen von @ant doc@ (s.o.), um zur Übersicht über die Klassen im Projekt zu gelangen.
+Die Klassen der Vorlage sind vollständig mit Javadoc kommentiert. Öffnen Sie die Datei @index.html@ (wählen Sie den Punkt _Open With -> System Editor_ im Kontextmenü) im Verzeichnis @build/doc@ nach Ausführen von @ant doc@ (s.o.), um zur Übersicht über die Klassen im Projekt zu gelangen. Sie müssen die von Ihnen angelegten Klassen ebenfalls dokumentieren. Es jedoch nicht notwendig, jede einzelne Methode zu kommentieren – beachten Sie jedoch folgende Anforderungen:
 
-Sie müssen die von Ihnen angelegten Klassen ebenfalls dokumentieren. Es jedoch nicht notwendig, jede einzelne Methode zu kommentieren – beachten Sie jedoch folgende Anforderungen:
-
-* jede Methode und jede Variable, die als @public@ oder @protected@ markiert ist, muss dokumentiert werden, inkl. der Parameter (@param), Rückgabewerte (@return) und Exceptions (@throws).
+* Jede Methode und jede Variable, die als @public@ oder @protected@ markiert ist, muss dokumentiert werden, inkl. der Parameter (param), Rückgabewerte (return) und Exceptions (throws).
 * Methoden mit geringerer Sichtbarkeit müssen dokumentiert werden, wenn sich die Funktionalität nicht ohne weiteres erschließt, oder wenn bestimmte Anforderungen an die Parameter gestellt werden (z.B. X darf nicht null sein, String darf keine Leerzeichen enthalten o.ä.).
 
-Die Anforderungen haben zur Folge, dass Sie umso weniger kommentieren müssen, je mehr Methoden und Variablen Sie nicht @public@ oder @protected@ deklarieren, und je besser Sie die Namen der Methoden und Variablen wählen. @String s@ muss in jedem Fall dokumentiert werden, @String currentWord@ nicht unbedingt.
+Die Anforderungen haben zur Folge, dass Sie umso weniger kommentieren müssen, je mehr Klassen, Methoden und Variablen Sie nicht @public@ oder @protected@ deklarieren, und je besser Sie die Namen der Methoden und Variablen wählen. @String s@ muss in jedem Fall dokumentiert werden, @String currentWord@ nicht unbedingt.
 
-Warnungen beim Ant-Build, welche die von Ihnen ausprogrammierten Klassen betreffen, weisen Sie darauf hin, dass Sie im Javadoc-Kommentar obligatorische Elemente vergessen oder leer gelassen haben. Diese Warnungen sollten Sie beherzigen und die Gründe dafür beseitigen.
-
-Nach Ausführung des Builds sollte die Dokumentation im Verzeichnis @build/doc@ aktualisiert sein. Neue Javadoc-Kommentare sollten nun ebenso wie neue, von Ihnen erzeugte und kommentierte Klassen in den HTML-Seiten erscheinen.
+Warnungen beim Ant-Build, welche die von Ihnen ausprogrammierten Klassen betreffen, weisen Sie darauf hin, dass Sie im Javadoc-Kommentar obligatorische Elemente vergessen oder leer gelassen haben. Diese Warnungen sollten Sie beherzigen und die Gründe dafür beseitigen. Nach Ausführung des Builds sollte die Dokumentation im Verzeichnis @build/doc@ aktualisiert sein. Neue Javadoc-Kommentare sollten nun ebenso wie neue, von Ihnen erzeugte und kommentierte Klassen in den HTML-Seiten erscheinen.
 
 h3. Externe Dokumentation
 
@@ -153,7 +147,7 @@ Die externe Dokumentation soll dazu dienen, die Funktionsweise Ihres Programms, 
 
 h2. 5. Tipps zur Vorgehensweise
 
-Die nachfolgenden Erläuterungen sind lediglich Hinweise, wie das komplexe Problem Keyword-Extraktion angegangen werden kann (genauer: wie wir denken, dass es am besten angegangen wird). Sie können diese Überlegungen einfach ignorieren und ein eigenes Design entwerfen, allerdings müssen Sie die oben (Abschnitt 4) spezifizierten Anforderungen sämtlich erfüllen.
+Die nachfolgenden Erläuterungen sind lediglich Hinweise, wie das komplexe Problem Keyword-Extraktion angegangen werden kann. Sie können diese Überlegungen einfach ignorieren und ein eigenes Design entwerfen, allerdings müssen Sie die oben (Abschnitt 4) spezifizierten Anforderungen sämtlich erfüllen.
 
 Auch wenn es vielleicht etwas trivial klingt: Überlegen Sie zunächst ohne Computer, stattdessen mit Zettel und Stift, wie Sie das Problem lösen können. Versuchen Sie, das Problem zunächst grob zu umschreiben und versuchen Sie dann, einzelne Teilprobleme darin ausfindig zu machen. Dann können Sie diese Strategie rekursiv auf die Teilprobleme anwenden, bis Sie schließlich feststellen, dass Sie nur eine relativ große Menge von einfachen Problemen lösen müssen.
 
@@ -163,17 +157,16 @@ Nutzen Sie außerdem die Möglichkeit, eigene Pakete anzulegen und so Ihr Progr
 
 h3. Komponenten
 
-Eine Keyword-Extraktion besteht im Grunde aus zwei Hauptkomponenten: Der Datenbeschaffung und der eigentlichen Extraktion von Keywords. Die Datenbeschaffung selbst besteht aus dem Einlesen von Daten von Websites, einer Vorverarbeitung und der Speicherung der eingelesenen Daten. Diese Überlegungen können etwa zu folgenden Komponenten führen:
+Eine Keyword-Extraktion besteht im Grunde aus zwei Hauptkomponenten: Der Datenbeschaffung und der eigentlichen Extraktion von Keywords. Die Datenbeschaffung selbst besteht aus dem Einlesen von Daten von Websites, einer Vorverarbeitung und der Speicherung der eingelesenen Daten. Diese Überlegungen könnten etwa zu folgenden Komponenten führen:
 
 table(#tableborders){ border: 2px solid #ccc; border-collapse: collapse; border-spacing: 0; width:100%;}.
 | *Komponente* | *Verwendet* | *Erzeugt* |
 | Crawler | URL | HTML |
 | Parser | HTML | Texte |
 | Preprocessor | Texte | Terme |
-| Extraction | Dokumente | Keywords |
-<style type="text/css"> #tableborders td {border: 1px solid #ccc;  padding: .1em .25em;} </style>
+| Extraction | Terme | Keywords |
 
-Soweit es sinnvoll ist, können Sie gerne auch Lösungen zu im Kurs gestellten Hausaufgaben für die Lösung der Hausarbeit verwenden, oder den zur Verfügung gestellten Beispielcode. Sie sollten sich dabei aber nicht darauf verlassen, dass die Code-Beispiele die Teilanforderungen korrekt erfüllen, sondern diese lediglich als Beispiele betrachten, wie Sie die geforderte Funktionalität grundsätzlich implementieren könnten.
+Soweit es sinnvoll ist, können Sie gerne auch Lösungen zu im Kurs gestellten Hausaufgaben für die Lösung der Hausarbeit verwenden, oder den zur Verfügung gestellten Beispielcode. Sie sollten sich dabei aber nicht darauf verlassen, dass die Code-Beispiele die Teilanforderungen korrekt erfüllen, sondern diese lediglich als Beispiele betrachten, wie Sie die geforderte Funktionalität grundsätzlich implementieren können.
 
 h3. Noch Fragen?
 
