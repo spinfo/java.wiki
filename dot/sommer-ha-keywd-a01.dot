@@ -1,0 +1,13 @@
+digraph {
+  node[shape=record]
+	Corpus[label="{Corpus\n\<\<Interface\>\>||getDocuments():List\<Document\>\ngetDf(term:String):Integer\ntoDot():String}"] 
+	Document[label="{Document\n\<\<Interface\>\>||getText():String\ngetTerms():Set\<String\>\ngetTf(term:String):Integer\ntoDot():String\ngetLocation():String}"]
+	Extractor[label="{Extractor\n\<\<Interface\>\>||extract(doc:Document):List\<String\>}"]
+	Keywd[label="{Keywd||report(corpus:Corpus, extractor:Extractor):File}"]
+	
+	Document -> Corpus [arrowhead=odiamond constraint=false]
+	Document -> Extractor [arrowhead=none]
+	Corpus -> Keywd [arrowhead=none]
+	Extractor -> Keywd [arrowhead=none constraint=false]
+	
+}
