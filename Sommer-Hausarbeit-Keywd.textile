@@ -69,7 +69,7 @@ Die Vorlage enthält folgende Verzeichnisse:
 Sowie die Dateien:
 
 * @build.xml@ definiert den Build-Prozess für Ant (s. Details unten)
-* @keywd.jar@ enthält eine ausführbare Referenzimplementierung der Zielfunktionalität (ausführbar auf der Kommandozeile über @java -jar keywd.jar@, optional kann der absolute Pfad zu einem serialisierten Korpus übergeben werden, s.u.)
+* @keywd.jar@ enthält eine ausführbare Referenzimplementierung der Zielfunktionalität. Erzeugt Ergebnisse im Ordner @build@, vgl. Programmausgabe (ausführbar auf der Kommandozeile über @java -jar keywd.jar@, optional kann der absolute Pfad zu einem serialisierten Korpus übergeben werden, s.u.)
 
 Damit Ihre Implementation im Hauptprogramm und in den JUnit-Tests genutzt wird, müssen Sie die Klassen @Keywd@ und @KeywdTests@ so anpassen, dass Instanzen Ihrer Klassen verwendet werden.
 
@@ -114,7 +114,7 @@ h3. Korpus
 
 h3. Extraktion
 
-* Entsprechend der auszuprogrammierenden Teile, die durch die Interfaces @Corpus@, @Document@ und @Extractor@ sowie die Methodenrümpfe in @Keywd@ vorgegeben sind, muss eine Ermittlung von Text, Termen, Ort und Keywords der verarbeiteten Websites implementiert werden. Die @toString@ Repräsentation von Dokumenten muss den Titel des Dokuments enthalten (vgl. Referenzimplementierung).
+* Entsprechend der auszuprogrammierenden Teile, die durch die Interfaces @Corpus@, @Document@ und @Extractor@ sowie die Methodenrümpfe in @Keywd@ vorgegeben sind, muss eine Ermittlung von Text, Termen, Ort und Keywords der verarbeiteten Websites implementiert werden. Sie können selbst entscheiden, wie viele Keywords extrahiert werden, und ob diese Anzahl je nach Ergebnis variiert. Die @toString@ Repräsentation von Dokumenten muss den Titel des Dokuments enthalten (vgl. Referenzimplementierung).
 * Zur Kapselung des Extraktionsalgorithmus wird das Interface @Extractor@ bereitgestellt (eine Form des Strategy-Patterns, das Sie vom Comparator kennen). Sie müssen mindestens zwei Strategien zur Extraktion implementieren: eine Häufigkeitsanalyse inklusive Stoppwortfilter, und eine TF-IDF-Analyse.
 * Bei der Berechnung von Termfrequenz (TF) und Dokumentenfrequenz (DF) muss ihr Programm in konstanter Zeit ein Ergebnis für diese Teilschritte liefern, damit die Laufzeitkomplexität der Keyword-Extraktion auch für größere Korpora praktikabel bleibt.
 
