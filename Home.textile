@@ -31,3 +31,5 @@ h3. Literatur
 * Gusfield, D. (1997), _Algorithms on Strings, Trees and Sequences_, Cambridge University Press.
 * Manning, C. D., Raghavan, P. and H. Schütze (2008), "Introduction to Information Retrieval":http://www-csli.stanford.edu/~hinrich/information-retrieval-book.html, Cambridge University Press.
 * Naftalin, M. and P. Wadler (2006), _Java Generics and Collections_, O'Reilly.
+
+<a href="http://wisentechnologies.com/it-courses/java-training.aspx" title="Java Training in Chennai">Java Training  in Chennai</a> | <a href="http://wisenitsolutions.com/IT-Courses/Java-Training" title="Online Java Training">Online Java Training</a>
